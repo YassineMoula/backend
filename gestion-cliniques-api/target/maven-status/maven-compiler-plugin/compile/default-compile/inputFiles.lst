@@ -1,0 +1,11 @@
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\config\CorsConfiguration.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\config\TypeCliniqueEventHandler.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\controllers\CliniqueRestController.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\controllers\TypeCliniqueRestController.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\entities\Clinique.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\entities\TypeClinique.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\GestionCliniquesApiApplication.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\repositories\CliniqueRepository.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\repositories\TypeCliniqueRepository.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\services\CliniqueService.java
+C:\Angular 2026\code\demos\gestion-cliniques-api\src\main\java\com\gestioncliniques\api\services\TypeCliniqueService.java
